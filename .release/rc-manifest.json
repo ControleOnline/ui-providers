@@ -1,0 +1,19 @@
+{
+  "version": "1.0.31",
+  "rc": 1,
+  "branch": "rc/1.0.31-rc.1",
+  "baseMaster": "35afd4c222ae9f324331cd5d554a14e9e22d5ab1",
+  "baseTag": "v1.0.29",
+  "tasks": [
+    8
+  ],
+  "taskRepository": "ControleOnline/ui-providers",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-providers": "57e6a68baaae650b8e82e168817c54b88983e9f3"
+  },
+  "sources": {
+    "task-8": "1a5ca5652fe519be06971a11362ff1ac183215c2"
+  },
+  "notes": "Version 1.0.31 (not 1.0.30): immutable tag v1.0.30 already points at dev 1fe255e."
+}
