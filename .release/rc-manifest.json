@@ -1,20 +1,19 @@
 {
-  "version": "1.0.29",
+  "version": "1.0.31",
   "rc": 1,
-  "branch": "rc/1.0.29-rc.1",
-  "baseMaster": "62b52156ccf50863e0da532f6722222d51517867",
-  "baseTag": "v1.0.28",
+  "branch": "rc/1.0.31-rc.1",
+  "baseMaster": "35afd4c222ae9f324331cd5d554a14e9e22d5ab1",
+  "baseTag": "v1.0.29",
   "tasks": [
-    1761
+    8
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/ui-providers",
   "frozen": true,
   "repositories": {
-    "ControleOnline/ui-providers": "83a01d851de78f5e19f61303afd7c0b7fe6e40fc"
+    "ControleOnline/ui-providers": "57e6a68baaae650b8e82e168817c54b88983e9f3"
   },
   "sources": {
-    "versão de produção v1.0.28": "b3f4aad73699915c98b6e82d647547efd237deb6",
-    "staging": "7ee242fb8297cd3cfda9e0327a735e4754c62aac",
-    "dev": "0bfdbf0a49cc728344538543cbb67780b2cec22a"
-  }
+    "task-8": "1a5ca5652fe519be06971a11362ff1ac183215c2"
+  },
+  "notes": "Version 1.0.31 (not 1.0.30): immutable tag v1.0.30 already points at dev 1fe255e."
 }
